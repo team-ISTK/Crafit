@@ -23,7 +23,7 @@
     src/
      └── main/
           ├── java/
-          │    └── com/example/app/
+          │    └── com/istk/crafit/
           │         ├── controller/
           │         ├── service/
           │         ├── repository/

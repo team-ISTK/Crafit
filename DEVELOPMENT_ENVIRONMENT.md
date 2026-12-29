@@ -11,7 +11,7 @@
 | 項目 | 使用技術・ツール |
 |---|---|
 | プログラミング言語 | Java 21 |
-| フレームワーク | Spring Boot 4.1.2 |
+| フレームワーク | Spring Boot 4.2.1 |
 | データベース | PostgreSQL17 |
 | ビルドツール | Gradle |
 | IDE | Eclipse |
